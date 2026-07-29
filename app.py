@@ -15,6 +15,24 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
+# Inject SEO and Open Graph meta tags
+seo_html = f"""
+<title>Pravin A Mathew – Matrimonial Profile</title>
+<meta name=\"description\" content=\"Discover Pravin A Mathew's profile: a strategic INTJ builder, entrepreneur, and loving partner seeking meaningful connection.\" />
+<link rel=\"canonical\" href=\"https://pravinmathew.streamlit.app/\" />
+<meta property=\"og:title\" content=\"Pravin A Mathew – Matrimonial Profile\" />
+<meta property=\"og:description\" content=\"Strategic builder, entrepreneur, and INTJ personality. Explore his values, dreams, and how he envisions a shared future.\" />
+<meta property=\"og:type\" content=\"website\" />
+<meta property=\"og:url\" content=\"https://pravinmathew.streamlit.app/\" />
+<meta property=\"og:image\" content=\"https://pravinmathew.streamlit.app/assets/pravin_photo.jpg\" />
+<meta name=\"twitter:card\" content=\"summary_large_image\" />
+<meta name=\"twitter:title\" content=\"Pravin A Mathew – Matrimonial Profile\" />
+<meta name=\"twitter:description\" content=\"Strategic builder, entrepreneur, and INTJ personality looking for a meaningful partnership.\" />
+<meta name=\"twitter:image\" content=\"https://pravinmathew.streamlit.app/assets/pravin_photo.jpg\" />
+"""
+st.markdown(seo_html, unsafe_allow_html=True)
+
+
 
 def html(content):
     st.markdown(content, unsafe_allow_html=True)
